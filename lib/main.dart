@@ -1,20 +1,16 @@
 import 'package:flutter/material.dart';
+import 'screen/home.dart';
 
 void main() {
-  runApp(const MainApp());
-}
-
-class MainApp extends StatelessWidget {
-  const MainApp({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    return const MaterialApp(
+  runApp(MaterialApp(
       home: Scaffold(
-        body: Center(
-          child: Text('Hello World!'),
+        appBar: AppBar(
+          title: const Text("CET App my130"),
+          backgroundColor: Colors.blue,
+          centerTitle: true,
         ),
+        body: const Home(),
       ),
-    );
-  }
+    ),
+  );
 }
